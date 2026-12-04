@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.asv
+*.m~
+*.mex*
+*.pyc
+*.log
+/experiments/results/
+/results/
+/third_party/
+/data/*
+!/data/README.md
