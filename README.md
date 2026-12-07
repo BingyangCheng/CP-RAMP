@@ -39,3 +39,33 @@ By default, the solvers fit rank, noise variance, and prior precision. The compl
 ## Experiments and data
 
 Experiment scripts are in `experiments/`. [Optional baseline dependencies](experiments/README.md) · [Dataset setup](data/README.md) · [Reference results](experiments/reference/README.md)
+
+## Citation
+
+If you use CP-RAMP in your research, please cite the paper. [arXiv:2612.07427](https://arxiv.org/abs/2612.07427)
+
+```bibtex
+@misc{cheng2026rankadaptive,
+  title         = {Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing},
+  author        = {Bingyang Cheng and Zhongtao Chen and Chen Zhang and Wei-Bin Kou and Jingreng Lei and Edmund Y. Lam and Yik-Chung Wu},
+  year          = {2026},
+  eprint        = {2612.07427},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.07427}
+}
+```
+
+For the related CP-GAMP method, please cite the following paper. [arXiv:2505.16305](https://arxiv.org/abs/2505.16305)
+
+```bibtex
+@misc{cheng2026largescale,
+  title         = {Large-Scale Bayesian Tensor Reconstruction via Approximate Message Passing},
+  author        = {Bingyang Cheng and Zhongtao Chen and Yichen Jin and Hao Zhang and Chen Zhang and Edmund Y. Lam and Yik-Chung Wu},
+  year          = {2026},
+  eprint        = {2505.16305},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2505.16305},
+  url           = {https://arxiv.org/abs/2505.16305}
+}
+```

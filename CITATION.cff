@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use CP-RAMP in your research, please cite the paper below."
+title: CP-RAMP
+type: software
+authors:
+  - family-names: Cheng
+    given-names: Bingyang
+repository-code: "https://github.com/BingyangCheng/CP-RAMP"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing"
+  authors:
+    - family-names: Cheng
+      given-names: Bingyang
+    - family-names: Chen
+      given-names: Zhongtao
+    - family-names: Zhang
+      given-names: Chen
+    - family-names: Kou
+      given-names: Wei-Bin
+    - family-names: Lei
+      given-names: Jingreng
+    - family-names: Lam
+      given-names: Edmund Y.
+    - family-names: Wu
+      given-names: Yik-Chung
+  year: 2026
+  url: "https://arxiv.org/abs/2612.07427"
+references:
+  - type: generic
+    title: "Large-Scale Bayesian Tensor Reconstruction via Approximate Message Passing"
+    authors:
+      - family-names: Cheng
+        given-names: Bingyang
+      - family-names: Chen
+        given-names: Zhongtao
+      - family-names: Jin
+        given-names: Yichen
+      - family-names: Zhang
+        given-names: Hao
+      - family-names: Zhang
+        given-names: Chen
+      - family-names: Lam
+        given-names: Edmund Y.
+      - family-names: Wu
+        given-names: Yik-Chung
+    year: 2026
+    doi: "10.48550/arXiv.2505.16305"
+    url: "https://arxiv.org/abs/2505.16305"
